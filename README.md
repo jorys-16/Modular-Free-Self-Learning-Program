@@ -35,7 +35,7 @@ A self-directed, university-inspired curriculum for mathematics, Python, data en
 
 **Why:** Learn to build reliable software and data systems that expose useful functionality through interfaces and APIs.
 
-- [MIT OpenCourseWare — Python and Computational Thinking (search 6.0001 and 6.0002)](https://ocw.mit.edu/)
+- [MIT OpenCourseWare — Python and Computational Thinking (search 6.0001 and 6.0002)](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/)
 - [Open Source Society University — Computer Science](https://github.com/ossu/computer-science)
 - [The Odin Project](https://www.theodinproject.com/)
 - [Full Stack Open — University of Helsinki](https://fullstackopen.com/en/)
